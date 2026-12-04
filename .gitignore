@@ -1,0 +1,19 @@
+# Editor and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Model weights and local data
+models/
+*.gguf
+
+# Local config and logs
+.env
+*.log
+*.local.txt

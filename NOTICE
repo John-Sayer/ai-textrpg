@@ -1,0 +1,20 @@
+ai-textrpg
+
+This product is licensed under the Apache License, Version 2.0.
+
+Models and third-party components:
+
+- Qwen2.5-3B-Instruct: Qwen RESEARCH LICENSE AGREEMENT (non-commercial,
+  research or evaluation only). The original demo used this model. Model
+  weights are not included in this repository.
+- Qwen3-4B-Instruct-2507: Apache License 2.0, by the Qwen team. This is the
+  recommended replacement model. Model weights are not included.
+- llama-cpp-python: MIT License. Installed as a Python package; not included.
+- psycopg2: LGPL, with the usual psycopg2 exceptions. Optional, only needed
+  when writing conversation logs to PostgreSQL.
+- Python standard library.
+
+This repository contains no model weights and no training data.
+
+The names of the copyright holders may not be used to endorse or promote
+products derived from this software without specific prior written permission.

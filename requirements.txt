@@ -1,0 +1,4 @@
+llama-cpp-python>=0.2.90
+
+# 可选：把对话记录写进 PostgreSQL 时再装
+# psycopg2-binary>=2.9
